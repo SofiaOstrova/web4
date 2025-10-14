@@ -1,0 +1,210 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  background: #ffffff;
+  font-family: "Pangolin", cursive;
+  line-height: 1.6;
+  color: #fff;
+  padding-top: 6.25em;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75em 1.5em;
+  background: #473f34;
+  backdrop-filter: blur(0.625em);
+  box-shadow: 0 0.25em 0.9em rgba(6, 41, 112, 0.171);
+  z-index: 1000;
+  border-bottom: 1px solid rgba(200, 200, 230, 0.6);
+}
+
+.logo {
+  font-family: "Pangolin", cursive;
+  font-weight: 600;
+  font-size: 1.4rem;
+  background: #AFAFAF;
+  color: #fff;
+  text-decoration: none;
+  padding: 0.4em 1em;
+  border-radius: 0.5em;
+}
+
+.menu {
+  display: flex;
+  gap: 0.75em;
+}
+
+.menu-item {
+  padding: 0.5em 1.2em;
+  text-decoration: none;
+  color: #473f34;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 0.8em;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(0.3em);
+  border: 1px solid rgba(200, 200, 230, 0.5);
+}
+
+.menu-item:hover {
+  background: #AFAFAF;
+  color: white;
+  transform: translateY(-0.125em);
+  box-shadow: 0 0.25em 0.6em rgba(255, 255, 255, 0.24);
+}
+
+.hero {
+  background-color: #AFAFAF;
+  text-align: center;
+  padding: 3.75em 1.25em 5em;
+  background-image: url('images/74e54143e794f42f0e2741742118a0ce.jpg');
+  background-size: cover;
+  background-position: left;
+  background-attachment: fixed;
+  text-shadow: 2px 2px 4px rgb(0, 0, 0);
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1em;
+}
+
+.photo-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2.5em;
+  flex-wrap: wrap;
+}
+
+.side-pic {
+  width: 180px;
+  border-radius: 50%;
+  opacity: 0.9;
+  transition: all 0.3s ease;
+  transform: scale(0.95);
+}
+
+.center-pic {
+  width: 350px;
+  border-radius: 13%;
+  border: 8px dotted #fff;
+    margin-bottom: 4em;
+}
+
+.side-pic:hover {
+ background-color: rgb(0, 0, 0);
+  opacity: 100%;
+  transform: scale(8);
+}
+
+.content-section {
+  max-width: 800px;
+  margin: 2.5em auto;
+  padding: 0 1.25em;
+}
+
+.framed {
+  background: rgba(71, 63, 52, 0.9);
+  border: 8px dotted #ffffff;
+  border-radius: 1.25em;
+  padding: 2em 1.5em;
+  box-shadow: 0 0.5em 1.2em rgba(0, 0, 0, 0.452);
+}
+
+.content-section h2 {
+  font-size: 2rem;
+  color: #fff;
+  background: #AFAFAF;
+  text-align: center;
+  border-radius: 0.8em;
+  padding: 0.4em;
+  margin-bottom: 1em;
+}
+
+.intro-text {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #473f34;
+  background: #fff;
+  border-radius: 0.8em;
+  padding: 0.6em 1em;
+  text-align: center;
+  margin-bottom: 1em;
+  text-shadow: none;
+}
+
+p {
+  background-color: #473f34;
+  margin: 0.5em ;
+  border-radius: 1.25em;
+  text-align: center;
+  padding: 0.6em;
+}
+
+a {
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+
+.gallery {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.75em;
+  margin: 1.25em 0;
+}
+
+.gallery img:nth-child(1) {
+  width: 100px;
+}
+.gallery img:nth-child(2) {
+  width: 170px;
+}
+.gallery img:nth-child(3) {
+  width: 235px;
+}
+
+.works-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5em;
+  justify-items: center;
+  align-items: center;
+}
+
+.works-grid .wide {
+  grid-column: 1 / 3;
+  justify-self: center;
+}
+
+.work-img {
+  width: 300px;}
+
+
+.student-info {
+  background: rgba(71, 63, 52, 0.9);;
+  color: #ffffff;
+  font-weight: 300;
+  margin-top: 1.5em;
+  border-radius: 1em;
+  padding: 0.6em;
+}
+
